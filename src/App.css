@@ -1,0 +1,49 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background:  #ffffff;
+      border-bottom: solid 1px #02471f;
+}
+
+.navbar .logo {
+  color: #02471f;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.navbar a {
+  color: #02471f;
+  text-decoration: none;
+}
+
+.navbar a.active {
+  border-bottom: 2px solid #02471f;
+}
+
+.page {
+  min-height: 70vh;
+  padding: 60px;
+}
+
+.footer {
+  text-align: center;
+  padding: 20px;
+  background: #014126;
+  color: #fff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+

@@ -1,0 +1,124 @@
+/* Top Bar */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 40px;
+      background: #063818;
+  color: #fff;
+  font-size: 14px;
+}
+
+.social-icons a {
+  color: #fff;
+  margin-right: 12px;
+  font-size: 16px;
+}
+
+.social-icons a:hover {
+  color: #00aaff;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  text-decoration: none;
+  color: #000;
+  
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #000;
+  font-weight: 500;
+}
+
+.nav-links a.active {
+  color: #0e3601;
+}
+.contact-btn {
+  background: #02471f;          /* أخضر */
+  color: #fff !important;
+    padding: 15px 22px;
+    border-radius: 20px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+/* Hover */
+.contact-btn:hover {
+  background: #0e3601;          /* أخضر أغمق */
+  transform: translateY(-2px);
+}
+
+/* لو اللينك Active */
+.contact-btn.active {
+  background: #1e8449;
+}
+
+
+/* HAMBURGER */
+.hamburger {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+  color: #063818;
+  z-index: 1001;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+
+  .nav-links {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    height: 100vh;
+    width: 280px;
+    background: #fff;
+    flex-direction: column;
+    padding: 120px 30px;
+    gap: 25px;
+    box-shadow: -20px 0 40px rgba(0,0,0,0.15);
+    transition: right 0.4s ease;
+    z-index: 1000;
+  }
+
+  .nav-links.open {
+    right: 0;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  .nav-links a {
+    font-size: 18px;
+  }
+
+  .contact-btn {
+    text-align: center;
+    padding: 14px;
+  }
+
+  .top-bar {
+    display: none;
+  }
+}

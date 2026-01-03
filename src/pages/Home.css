@@ -1,0 +1,789 @@
+html,
+body {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+
+.home {
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  background-image: url("../assets/Profi-Dennehy-6-scaled.webp"); /* غير المسار حسب صورتك */
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed; /* دي اللي بتخلي الصورة ثابتة */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+  position: relative;
+}
+
+
+.hero h1,
+.hero h2,
+.hero p,
+.hero .hero-buttons {
+  animation: floatText 4s ease-in-out infinite;
+}
+
+@keyframes floatText {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.4);
+}
+
+.hero * {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-buttons {
+  margin-top: 20px;
+}
+
+.hero button {
+  padding: 10px 25px;
+  margin: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+.hero .outline {
+  background: transparent;
+  border: 1px solid white;
+  color: white;
+}
+
+.features {
+  display: flex;
+  gap: 30px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 50px 20px;
+  background: #f9f9f9;
+}
+
+.feature-card {
+  flex: 1;
+  min-width: 250px;
+  max-width: 350px;
+  background: #034112;
+  color: #fff;
+  padding: 25px 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.8s ease;
+}
+
+.feature-card.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.feature-icon {
+  font-size: 40px;
+  color: #2ecc71;
+  margin-bottom: 15px;
+}
+
+.feature-card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+}
+
+.feature-card p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #d7e8d9;
+}
+
+/* Hover effect */
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 35px rgba(0,0,0,0.15);
+  transition: all 0.3s ease;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .features {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* ABOUT */
+.about {
+  padding: 100px 10%;
+  background-color: #f9f9f9;
+}
+
+.about-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+}
+
+/* ================= LEFT TEXT ================= */
+
+.about-text {
+  flex: 1;
+}
+
+.about-text h2 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.about-text h3 {
+  font-size: 20px;
+  color: #2e8b57;
+  margin-bottom: 25px;
+}
+
+.about-text p {
+  line-height: 1.8;
+  color: #555;
+  margin-bottom: 20px;
+  max-width: 520px;
+}
+
+.about-text button {
+  padding: 12px 28px;
+  border: none;
+  background: #2e8b57;
+  color: #fff;
+  font-size: 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.about-text button:hover {
+  background: #256f46;
+}
+
+/* ================= RIGHT IMAGES ================= */
+
+.about-images {
+  flex: 0.7;
+  display: flex;
+  justify-content: center;
+}
+
+.image-stack {
+  position: relative;
+  width: 260px;
+  height: 320px;
+}
+
+.image-stack img {
+  width: 180px;
+  border-radius: 10px;
+  object-fit: cover;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.img1 {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.img2 {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+}
+
+/* ================= FADE IN ON SCROLL ================= */
+
+.fade-section {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: opacity 1.2s ease, transform 1.2s ease;
+}
+
+.fade-section.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+.about-text {
+  transform: translateX(-40px);
+  transition: 1.2s ease;
+}
+
+.about-images {
+  transform: translateX(40px);
+  transition: 1.2s ease;
+}
+
+.fade-section.show .about-text,
+.fade-section.show .about-images {
+  transform: translateX(0);
+}
+
+
+
+
+
+
+
+.services,
+.quality {
+  padding: 60px 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+
+.services {
+  padding: 80px 10%;
+  background-color: #f9f9f9;
+}
+
+.services-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+/* النص */
+.services-text {
+  flex: 1;
+}
+
+.services-text h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.services-text p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+/* الجريد */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.services-grid div {
+  background: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  font-weight: 500;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* الصور */
+.services-images {
+  flex: 0.6;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.services-images img {
+  width: 180px;
+  object-fit: contain;
+}
+
+
+/* الحالة قبل الظهور */
+.fade-in {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 1.2s ease, transform 1.2s ease;
+}
+
+/* لما يدخل الشاشة */
+.fade-in.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+/* ================= Fade In Animation ================= */
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(40px);
+  animation: fadeInUp 1.2s ease forwards;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* الحالة الافتراضية */
+.reveal {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: opacity 1s ease-out, transform 1s ease-out;
+}
+
+/* لما يدخل الشاشة */
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+
+/* QUALITY */
+.quality ul {
+  margin-top: 20px;
+}
+
+.quality li {
+  margin-bottom: 10px;
+}
+
+
+/* HOME CATEGORIES */
+.home-categories {
+  padding: 60px 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.home-categories h2 {
+  margin-bottom: 25px;
+  font-size: 32px;
+}
+
+.home-categories .mt {
+  margin-top: 60px;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.category-card {
+  background: #f8fafc;
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: transform 0.3s;
+}
+
+.category-card:hover {
+  transform: translateY(-5px);
+}
+
+.category-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.category-card h4 {
+  margin: 15px 0 10px;
+}
+
+.read-more {
+  display: inline-block;
+  margin-bottom: 15px;
+  padding: 8px 18px;
+  background: #0f172a;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.read-more:hover {
+  background: #1e293b;
+}
+
+
+.hero .btn {
+  padding: 10px 25px;
+  margin: 10px;
+  background: white;
+  color: #0f172a;
+  text-decoration: none;
+  display: inline-block;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.hero .btn.outline {
+  background: transparent;
+  border: 1px solid white;
+  color: white;
+}
+
+.hero .btn:hover {
+  opacity: 0.85;
+}
+
+
+/* VALUES & VISION */
+.values-vision {
+  padding: 90px 10%;
+  background-color: #f8f9fa;
+}
+
+.values-container {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 60px;
+}
+
+/* ================= LEFT CONTENT ================= */
+
+.values-content {
+  flex: 1;
+}
+
+.values-content h2 {
+  font-size: 34px;
+  margin-bottom: 20px;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-bottom: 40px;
+}
+
+.values-grid div {
+  background: #fff;
+  padding: 14px 18px;
+  border-radius: 8px;
+  font-weight: 500;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.vision,
+.brand-story {
+  margin-bottom: 35px;
+}
+
+.vision p,
+.brand-story p {
+  line-height: 1.8;
+  color: #555;
+}
+
+/* ================= RIGHT IMAGES ================= */
+
+.values-images {
+  flex: 0.6;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.values-images img {
+  width: 180px;
+  object-fit: contain;
+}
+
+/* ================= FADE IN ON SCROLL ================= */
+
+.fade-section {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: opacity 1.2s ease, transform 1.2s ease;
+}
+
+.fade-section.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+.values-content {
+  transition-delay: 0.2s;
+}
+
+.values-images {
+  transition-delay: 0.4s;
+}
+
+
+.brand-story p {
+  max-width: 900px;
+  line-height: 1.8;
+  margin-bottom: 15px;
+}
+
+
+.advantage {
+  width: 100%;
+  min-height: 100vh;
+  background-image: url("../assets/advantage.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  padding: 100px 20px;
+  text-align: center;
+  color: #fff;
+  position: relative;
+  margin: 0;
+}
+
+
+
+
+.advantage::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+.advantage * {
+  position: relative;
+  z-index: 1;
+}
+
+
+.advantage h2,
+.advantage p {
+  animation: floatText 4s ease-in-out infinite;
+}
+
+@keyframes floatText {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+
+.advantage h2 {
+  font-size: 42px;
+  margin-bottom: 30px;
+}
+
+.advantage p {
+  max-width: 900px;
+  margin: 0 auto 25px;
+  line-height: 1.8;
+  font-size: 18px;
+}
+
+
+
+
+.portfolio {
+  width: 100%;
+  min-height: 100vh;
+  background-image: url("../assets/frozen-vegetables copy.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  padding: 100px 20px;
+  text-align: center;
+  color: #fff;
+  position: relative;
+  margin: 0;
+}
+
+
+.portfolio::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+.portfolio * {
+  position: relative;
+  z-index: 1;
+}
+
+.portfolio h2,
+.portfolio p {
+  animation: floatText 4s ease-in-out infinite;
+}
+
+@keyframes floatText {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+
+.portfolio h2 {
+  font-size: 42px;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+}
+
+.portfolio p {
+  max-width: 900px;
+  margin: 0 auto;
+  line-height: 1.8;
+  font-size: 18px;
+  text-transform: uppercase;
+}
+
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+
+
+.advantage,
+.portfolio {
+  width: 100%;
+  max-width: none;   /* ← مهم جدًا */
+  margin: 0;
+}
+
+
+.quality {
+  padding: 100px 10%;
+  background-color: #ffffff;
+}
+
+.quality-container {
+  display: flex;
+  align-items: flex-start;
+  gap: 60px;
+}
+
+/* ================= LEFT CONTENT ================= */
+
+.quality-content {
+  flex: 1;
+}
+
+.quality-content h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.quality-intro {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #555;
+  margin-bottom: 35px;
+}
+
+.quality-list {
+  list-style: none;
+  padding: 0;
+}
+
+.quality-list li {
+  position: relative;
+  padding-left: 30px;
+  margin-bottom: 22px;
+  line-height: 1.7;
+  color: #444;
+}
+
+.quality-list li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  top: 2px;
+  color: #2e8b57;
+  font-weight: bold;
+}
+
+/* ================= RIGHT IMAGES ================= */
+
+.quality-images {
+  flex: 0.6;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.quality-images img {
+  width: 180px;
+  object-fit: contain;
+}
+
+/* ================= FADE IN ON SCROLL ================= */
+
+.fade-section {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: opacity 1.2s ease, transform 1.2s ease;
+}
+
+.fade-section.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.fade-section {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: opacity 1.2s ease, transform 1.2s ease;
+}
+
+.fade-section.show {
+  opacity: 1;
+  transform: translateY(0);
+}
