@@ -1,0 +1,33 @@
+{
+  "files": {
+    "main.css": "/KytEgy/static/css/main.8fd0f018.css",
+    "main.js": "/KytEgy/static/js/main.4bbc51b5.js",
+    "static/media/frozen-vegetables copy.jpg": "/KytEgy/static/media/frozen-vegetables copy.2bc9995627246925fcb6.jpg",
+    "static/media/Profi-Dennehy-6-scaled.webp": "/KytEgy/static/media/Profi-Dennehy-6-scaled.94df37d4a261b4b0dcc6.webp",
+    "static/media/Strawberries.webp": "/KytEgy/static/media/Strawberries.b6257eaeff41e4504b66.webp",
+    "static/media/ISO.png": "/KytEgy/static/media/ISO.d21536d090aba50b3d2d.png",
+    "static/media/frozen-vegetables.jpg": "/KytEgy/static/media/frozen-vegetables.d9c35bbb6162eab0566e.jpg",
+    "static/media/advantage.jpg": "/KytEgy/static/media/advantage.be8a1b4400ca2d44555e.jpg",
+    "static/media/frozen-vegetables.webp": "/KytEgy/static/media/frozen-vegetables.48292aba64f2f2edf1f1.webp",
+    "static/media/Boroccoli.webp": "/KytEgy/static/media/Boroccoli.f8782d0adf2d8a3c6686.webp",
+    "static/media/food-export.png": "/KytEgy/static/media/food-export.ebaee789397b40846e7a.png",
+    "static/media/Beans.webp": "/KytEgy/static/media/Beans.4159fe7cab647bcc9e3d.webp",
+    "static/media/BLUEBERRIES.webp": "/KytEgy/static/media/BLUEBERRIES.adb123a0fac80924357f.webp",
+    "static/media/French-Fries.webp": "/KytEgy/static/media/French-Fries.8ded24939b4059bb6ab0.webp",
+    "static/media/Peas.webp": "/KytEgy/static/media/Peas.13e4bcb76033fb89d1c2.webp",
+    "static/media/Mixed-Vegetables.webp": "/KytEgy/static/media/Mixed-Vegetables.f68ad17148d133684c9d.webp",
+    "static/media/about-frozen-vegetables.webp": "/KytEgy/static/media/about-frozen-vegetables.fcaec7ff9d44e6f2345f.webp",
+    "static/media/OKRA.webp": "/KytEgy/static/media/OKRA.46332e198d4bd7abd73e.webp",
+    "static/media/ARTICHOKES.webp": "/KytEgy/static/media/ARTICHOKES.c24072c8bc1dafbe66a4.webp",
+    "static/media/Cauliflower.webp": "/KytEgy/static/media/Cauliflower.2d32b52a6fe37f94a0fc.webp",
+    "static/media/Mango.webp": "/KytEgy/static/media/Mango.a54708b27916220f1dab.webp",
+    "static/media/navba.webp": "/KytEgy/static/media/navba.9e93dcec4c9afca8ee39.webp",
+    "index.html": "/KytEgy/index.html",
+    "main.8fd0f018.css.map": "/KytEgy/static/css/main.8fd0f018.css.map",
+    "main.4bbc51b5.js.map": "/KytEgy/static/js/main.4bbc51b5.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8fd0f018.css",
+    "static/js/main.4bbc51b5.js"
+  ]
+}
